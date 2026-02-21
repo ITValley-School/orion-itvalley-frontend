@@ -1,0 +1,50 @@
+@import 'tailwindcss';
+
+:root {
+	font-family: 'Inter', 'Segoe UI', sans-serif;
+	color: #f8fafc;
+	background: #050505;
+	text-rendering: geometricPrecision;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	min-height: 100vh;
+	background-color: #050505;
+	color: #f8fafc;
+}
+
+h1,
+h2,
+h3,
+h4 {
+	font-family: 'Bricolage Grotesque', 'Inter', sans-serif;
+}
+
+.orion-stars {
+	background-image:
+		radial-gradient(1px 1px at 20px 30px, #fff, transparent),
+		radial-gradient(1px 1px at 40px 70px, #fff, transparent),
+		radial-gradient(1px 1px at 50px 160px, #fff, transparent),
+		radial-gradient(1.5px 1.5px at 90px 40px, #fff, transparent),
+		radial-gradient(1px 1px at 130px 80px, #fff, transparent);
+	background-size: 200px 200px;
+	opacity: 0.18;
+}
+
+.grid-dark {
+	background-image:
+		linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+		linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+	background-size: 26px 26px;
+}
+
+.orange-glow {
+	box-shadow:
+		0 0 24px rgba(251, 146, 60, 0.25),
+		inset 0 0 18px rgba(249, 115, 22, 0.08);
+}
