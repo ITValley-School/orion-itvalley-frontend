@@ -29,6 +29,18 @@ npm run dev
 npm run dev -- --open
 ```
 
+### Orion backend integration (Drive real)
+
+Create a `.env` in this frontend with:
+
+```env
+PUBLIC_ORION_API_BASE_URL=http://127.0.0.1:8000
+PUBLIC_DRIVE_FOLDERS=Aulas:<FOLDER_ID_1>;Eventos:<FOLDER_ID_2>
+```
+
+- `PUBLIC_ORION_API_BASE_URL`: Orion backend URL.
+- `PUBLIC_DRIVE_FOLDERS`: list of Drive folders shown to users (`Nome:ID` separated by `;`).
+
 ## Building
 
 To create a production version of your app:
